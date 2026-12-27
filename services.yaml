@@ -1,0 +1,61 @@
+play:
+  target:
+    entity:
+      domain: media_player
+  fields:
+    station:
+      required: true
+      selector:
+        select:
+          options:
+            - value: top
+              label: TOP
+            - value: top2
+              label: TOP2
+            - value: dance_top_1000
+              label: DANCE TOP 1000
+            - value: top_techno
+              label: TOP TECHNO
+            - value: top_retro_arena
+              label: TOP RETRO ARENA
+            - value: top_zen
+              label: TOP ZEN
+            - value: top_schaamteloos
+              label: TOP SCHAAMTELOOS
+            - value: top_zillion
+              label: TOP ZILLION
+            - value: one_world_radio
+              label: ONE WORLD RADIO
+            - value: top_ibiza
+              label: TOP IBIZA
+
+refresh:
+  target:
+    entity:
+      domain: media_player
+  fields:
+    station:
+      required: false
+      selector:
+        select:
+          options:
+            - value: top
+              label: TOP
+            - value: top2
+              label: TOP2
+            - value: dance_top_1000
+              label: DANCE TOP 1000
+            - value: top_techno
+              label: TOP TECHNO
+            - value: top_retro_arena
+              label: TOP RETRO ARENA
+            - value: top_zen
+              label: TOP ZEN
+            - value: top_schaamteloos
+              label: TOP SCHAAMTELOOS
+            - value: top_zillion
+              label: TOP ZILLION
+            - value: one_world_radio
+              label: ONE WORLD RADIO
+            - value: top_ibiza
+              label: TOP IBIZA

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TOPradio",
+        "description": "Voegt alle TOPradio-zenders toe als mediabron en toont per zender wat er nu speelt."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "TOPradio is al geconfigureerd."
+    }
+  },
+  "services": {
+    "play": {
+      "name": "Zender afspelen",
+      "description": "Speel een TOPradio-zender af met het zenderlogo en het nummer van nu als metadata.",
+      "fields": {
+        "station": {
+          "name": "Zender",
+          "description": "De TOPradio-zender die je wil afspelen."
+        }
+      }
+    },
+    "refresh": {
+      "name": "Nu speelt vernieuwen",
+      "description": "Herlaadt de zender die al speelt, zodat het huidige nummer en logo opnieuw worden meegestuurd. De weergave valt heel even weg.",
+      "fields": {
+        "station": {
+          "name": "Zender",
+          "description": "Optioneel: forceer een zender in plaats van hem uit de speler te halen."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "no_media_player": {
+      "message": "Kies minstens één mediaspeler om de zender op af te spelen."
+    },
+    "unknown_station": {
+      "message": "Onbekende zender: {station}. Gebruik een van de TOPradio-zenders."
+    },
+    "nothing_to_refresh": {
+      "message": "Geen spelende TOPradio-zender gevonden op de gekozen mediaspelers."
+    }
+  }
+}

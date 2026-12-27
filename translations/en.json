@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TOPradio",
+        "description": "Adds every TOPradio station as a media source and reports what each station is playing right now."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "TOPradio is already set up."
+    }
+  },
+  "services": {
+    "play": {
+      "name": "Play station",
+      "description": "Play a TOPradio station with the station artwork and the current track as metadata.",
+      "fields": {
+        "station": {
+          "name": "Station",
+          "description": "The TOPradio station to play."
+        }
+      }
+    },
+    "refresh": {
+      "name": "Refresh now playing",
+      "description": "Reload the station a player is already playing, so the current track and artwork are sent again. Playback briefly interrupts.",
+      "fields": {
+        "station": {
+          "name": "Station",
+          "description": "Optional: force a station instead of detecting it from the player."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "no_media_player": {
+      "message": "Select at least one media player to play the station on."
+    },
+    "unknown_station": {
+      "message": "Unknown station: {station}. Use one of the TOPradio station slugs."
+    },
+    "nothing_to_refresh": {
+      "message": "No playing TOPradio station found on the selected media players."
+    }
+  }
+}
