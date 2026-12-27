@@ -1,4 +1,5 @@
 {
     "name": "TOPradio",
-	"country": "BE"
+    "country": "BE",
+    "homeassistant": "2026.11.0"
 }
