@@ -1,12 +1,15 @@
 {
   "domain": "topradio",
   "name": "TOPradio",
-  "version": "1.0.3",
-  "documentation": "https://github.com/Jurgen-DOUCHY/topradio",
-  "dependencies": [],
+  "after_dependencies": ["media_source"],
+  "categories": ["media_entertainment.music_radio_services"],
   "codeowners": ["@Jurgen-DOUCHY"],
-  "requirements": [],
   "config_flow": true,
-  "iot_class": "local_push",
-  "integration_type": "service"
+  "connectivity": ["cloud"],
+  "documentation": "https://github.com/Jurgen-DOUCHY/topradio",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Jurgen-DOUCHY/topradio/issues",
+  "single_config_entry": true,
+  "version": "1.1.0"
 }
