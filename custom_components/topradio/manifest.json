@@ -6,10 +6,10 @@
   "codeowners": ["@Jurgen-DOUCHY"],
   "config_flow": true,
   "connectivity": ["cloud"],
-  "documentation": "https://github.com/Jurgen-DOUCHY/topradio",
+  "documentation": "https://github.com/Jurgen-DOUCHY/TOPradio-player",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/Jurgen-DOUCHY/topradio/issues",
+  "issue_tracker": "https://github.com/Jurgen-DOUCHY/TOPradio-player/issues",
   "single_config_entry": true,
   "version": "1.1.0"
 }
