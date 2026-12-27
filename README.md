@@ -2,6 +2,12 @@
 
 TOPradio source integration
 
+[![Home Assistant version](https://img.shields.io/badge/Home%20Assistant-2026.11.0-41BDF4)](https://www.home-assistant.io/)
+
+[![My Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FJurgen-DOUCHY%2FTOPradio-player)
+
+TOPradio source integration
+
 ## Description
 Adds all the TOPradio Belgium channels as media source to Homeassistant.
 
@@ -9,10 +15,9 @@ More info about TOPradio on https://www.topradio.be
 
 ## Installation
 
-1. Connect your GitHub account in Home Assistant.
-2. Go to **Settings → Devices & Services → Marketplace**.
-3. Click **Add from link** and enter `https://github.com/Jurgen-DOUCHY/TOPradio-player`.
-4. The Marketplace installs the custom component under `custom_components/topradio`.
+1. Go to **Settings → Devices & Services → Marketplace**.
+2. Click **Add from link** and enter `https://github.com/Jurgen-DOUCHY/topradio`.
+3. The Marketplace installs the custom component under `custom_components/topradio`.
 
 ## Supported stations
 
@@ -37,7 +42,7 @@ The integration is a config entry for domain `topradio` with platform `SENSOR`. 
 
 ![Version](https://img.shields.io/badge/v1.1.0-blue)
 
-[View tag v1.1.0 on GitHub](https://github.com/Jurgen-DOUCHY/TOPradio-player/tags/v1.1.0)
+[View tag v1.1.0 on GitHub](https://github.com/Jurgen-DOUCHY/topradio/tags/v1.1.0)
 
 ## Conventional commits
 
